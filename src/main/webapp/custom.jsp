@@ -5,12 +5,10 @@
 <head>
     <meta charset="UTF-8">
     <title>Personnalisé</title>
+    <link rel="stylesheet" href="${pageContext.request.contextPath}/style.css">
 </head>
 <body>
-    <nav>
-        <a href="${pageContext.request.contextPath}/gallery">Aléatoire</a>
-        <a href="${pageContext.request.contextPath}/gallery?page=select">Personnalisé</a>
-    </nav>
+    <%@ include file="header.jsp" %>
 
     <form action="${pageContext.request.contextPath}/gallery?page=custom" method="post">
         <fieldset>
@@ -28,7 +26,9 @@
             </select>
             <br>
 
-            <input type="submit" value="Valider">
+            <div class="submit">
+                <input type="submit" value="Valider">
+            </div>
         </fieldset>
     </form>
 </body>

@@ -5,18 +5,16 @@
 <head>
     <meta charset="UTF-8">
     <title>Gallery</title>
+    <link rel="stylesheet" href="${pageContext.request.contextPath}/style.css">
 </head>
 <body>
-    <nav>
-        <a href="${pageContext.request.contextPath}/gallery">Aléatoire</a>
-        <a href="${pageContext.request.contextPath}/gallery?page=select">Personnalisé</a>
-    </nav>
+    <%@ include file="header.jsp" %>
 
     <h1>Gallerie</h1>
 
-    <div>
+    <div class="gallery">
         <c:forEach var="image" items="${requestScope.images}">
-            <img src="${pageContext.request.contextPath}/${image.path}" alt="${image.name}" height="150">
+            <img src="${pageContext.request.contextPath}/${image.path}" alt="${image.name}">
         </c:forEach>
     </div>
 </body>
