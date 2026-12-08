@@ -5,6 +5,7 @@ import jakarta.inject.Inject;
 import jakarta.servlet.http.HttpServletRequest;
 
 @ApplicationScoped
+// Cas d'usage 2 
 public class CustomGalleryCommand extends Command {
 
     @Inject

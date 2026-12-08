@@ -1,6 +1,6 @@
 package fr.urn.mastersime.model;
 import java.io.Serializable;
-
+//Modèle une image (nom + chemin)
 public class Image implements Serializable {
     private static final long serialVersionUID = 1L;
 

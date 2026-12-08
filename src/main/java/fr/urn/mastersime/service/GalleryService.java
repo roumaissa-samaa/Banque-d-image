@@ -7,9 +7,11 @@ import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
 
 @ApplicationScoped
+//utilise par les commandes pour récupérer les images
 public class GalleryService implements Serializable {
     private static final long serialVersionUID = 1L;
 
+    // Dépendance vers ImageBank injectée par CDI
     @Inject
     private ImageBank imageBank;
 

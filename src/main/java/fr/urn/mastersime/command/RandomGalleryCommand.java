@@ -5,6 +5,7 @@ import jakarta.inject.Inject;
 import jakarta.servlet.http.HttpServletRequest;
 
 @ApplicationScoped
+// Cas d'usage 1 : 50 images aléatoires
 public class RandomGalleryCommand extends Command {
 
     @Inject

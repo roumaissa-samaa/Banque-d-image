@@ -4,12 +4,13 @@ import java.io.Serializable;
 import java.util.ArrayList;
 import java.util.List;
 import jakarta.enterprise.context.ApplicationScoped;
+// Modèle : la banque d'images, une seule instance pour toute l'application
 @ApplicationScoped
 public class ImageBank implements Serializable {
     private static final long serialVersionUID = 1L;
     private List<ImageCategory> categories = new ArrayList<>();
     public ImageBank() { }
-
+    // Parcourt le dossier images 
     public void load(String realPath, String webFolder) {
         categories.clear();
         File root = new File(realPath);
@@ -73,6 +74,7 @@ public class ImageBank implements Serializable {
         }
         return names;
     }
+    // Tire n images au hasard, sans doublon
     private List<Image> pickRandom(List<Image> source, int n) {
         List<Image> copy = new ArrayList<>(source);
         List<Image> result = new ArrayList<>();

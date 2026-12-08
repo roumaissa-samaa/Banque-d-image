@@ -14,6 +14,7 @@ import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 
 @WebServlet("/gallery")
+//Srvlet unique qui reçoit toutes les requêtes et les délègue aux commandes
 public class FrontController extends HttpServlet {
     private static final long serialVersionUID = 1L;
     @Inject
